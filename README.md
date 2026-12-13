@@ -20,9 +20,9 @@ Găzduit pe Vercel, fără build (Framework Preset: Other, Build Command gol, Ou
 Setările de headere sunt în `vercel.json`; `.vercelignore` exclude fișierele care nu trebuie servite.
 
 ## Domeniu
-Adresa publică apare în linkurile canonice, og:image, sitemap.xml și robots.txt. Când se schimbă domeniul:
+Titlurile, descrierile, Open Graph, JSON-LD, sitemap.xml și robots.txt sunt generate de `tools/build-seo.py` (editează titlurile acolo). Când se schimbă domeniul:
 
-    python tools/set-domain.py https://domeniul-nou.ro
+    python tools/build-seo.py https://domeniul-nou.ro
 
 ## De completat
 - Prețurile: în `preturi.html`, marcate cu `<!-- PREȚ -->`.
