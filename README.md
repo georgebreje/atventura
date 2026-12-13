@@ -19,6 +19,11 @@ Deschide `index.html` în browser sau pornește un server static:
 Găzduit pe Vercel, fără build (Framework Preset: Other, Build Command gol, Output Directory: `.`).
 Setările de headere sunt în `vercel.json`; `.vercelignore` exclude fișierele care nu trebuie servite.
 
+## Domeniu
+Adresa publică apare în linkurile canonice, og:image, sitemap.xml și robots.txt. Când se schimbă domeniul:
+
+    python tools/set-domain.py https://domeniul-nou.ro
+
 ## De completat
 - Prețurile: în `preturi.html`, marcate cu `<!-- PREȚ -->`.
 - Datele proiectului UE (valoare, perioadă, obiectiv): în `proiect-cofinantat.html`, comentariul `<!-- PROIECT -->`.

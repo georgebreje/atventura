@@ -5,3 +5,4 @@ ATVentura_Logo_Circular_*.png
 assets/fonts/*.ttf
 .gitignore
 .vercelignore
+tools/
