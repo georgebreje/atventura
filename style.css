@@ -71,20 +71,6 @@ p { margin: 0 0 1em; }
 .text-link { font-weight: 700; color: var(--red-dark); text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 2px; }
 .text-link:hover { color: var(--red); }
 
-/* ---------- Bară finanțare UE (deasupra headerului, pe toate paginile) ---------- */
-.funding-bar { background: #fff; border-bottom: 1px solid var(--line); }
-.funding-bar a { display: flex; align-items: center; gap: 10px 26px; min-height: 52px; padding-block: 6px; text-decoration: none; color: #1c2a6b; }
-.funding-bar img { width: auto; height: 34px; }
-.funding-text { margin-left: auto; font-size: 13px; font-weight: 700; text-align: right; }
-.funding-text .more { margin-left: 8px; color: var(--red-dark); white-space: nowrap; }
-.funding-bar a:is(:hover, :focus-visible) .more { text-decoration: underline; text-underline-offset: 3px; }
-@media (max-width: 760px) {
-  .funding-bar a { justify-content: center; gap: 14px; min-height: 44px; }
-  .funding-bar img { height: 26px; }
-  .funding-text { display: none; }
-}
-@media (max-width: 380px) { .funding-bar img { height: 22px; } }
-
 /* ---------- Header + meniu ---------- */
 .site-header { position: sticky; top: 0; z-index: 30; background: rgb(254 253 253 / .96); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
 .site-header .wrap { display: flex; align-items: center; gap: 28px; min-height: 76px; }
