@@ -1,0 +1,7 @@
+# Fișiere din repo care nu trebuie servite public
+README.md
+BRAND_GUIDE.md
+ATVentura_Logo_Circular_*.png
+assets/fonts/*.ttf
+.gitignore
+.vercelignore

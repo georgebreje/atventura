@@ -1,0 +1,11 @@
+# Materiale sursă (fotografii originale, versiunea veche) – nu fac parte din site
+_backup-codex/
+drive-download-*/
+iarna/
+
+# Sistem / unelte
+.vercel
+.DS_Store
+Thumbs.db
+desktop.ini
+node_modules/
